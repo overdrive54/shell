@@ -162,7 +162,3 @@ $ complete -r kartana
 * [ ] Signal handling (`SIGINT` / `Ctrl+C` forwarding to foreground child processes)
 
 ---
-
-## License
-
-This project is open-source and available under the [MIT License](LICENSE).
